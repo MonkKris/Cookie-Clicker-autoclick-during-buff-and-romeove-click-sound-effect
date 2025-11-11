@@ -1,0 +1,3 @@
+javascript:setInterval(function() {
+    if (Object.keys(Game.buffs).length>0) Game.ClickCookie();
+}, 10);
